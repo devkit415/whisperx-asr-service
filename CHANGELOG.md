@@ -1,5 +1,11 @@
 # Changelog
 
+### Unreleased
+
+**New**
+
+- **Optional, opt-in Nemotron diarization backend:** set `DIARIZE_BACKEND=nemotron` to use `nvidia/Nemotron-3-Diarization` without a Hugging Face token or model agreements. It detects up to 8 speakers automatically, ignores speaker-count hints and does not return `speaker_embeddings`. The default remains `pyannote`, and nothing changes unless `DIARIZE_BACKEND=nemotron` is set; changing the variable needs a restart, and an unknown value fails startup. See [Choosing a Diarization Backend](README.md#choosing-a-diarization-backend) and [Diarization Backend](docs/configuration.md#diarization-backend).
+
 ### v0.6.0 (2026-12-24)
 
 **Upgrade notes**
